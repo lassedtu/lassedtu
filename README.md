@@ -27,7 +27,7 @@
 ### Pinned Repositories
 
 - [ginnOS](https://github.com/lassedtu/ginnOS): A hobby operating system built from scratch in C and x86 assembly.
-- [walcman](https://github.com/lassedtu/walcman): A lightweight terminal audio/music player using c and miniaudio.
+- [Backcloth](https://github.com/lassedtu/Backcloth): A macOS app to find, organize and automatically change desktop wallpapers.
 - [macstrap](https://github.com/lassedtu/macstrap): CLI tool for macOS that sets up a new Mac by installing software with homebrew.
 - [playground95](https://github.com/lassedtu/playground-95): Windows 95 inspired collection of fun games i coded.
 
